@@ -60,4 +60,4 @@ My journey began in high school with a four-year software engineering course, wh
 ## 📱 Connect with Me
 #### 📧 [Gmail](mailto:sanilachowdhury@gmail.com)
 #### 💼 [LinkedIn](https://www.linkedin.com/in/sanilachowdhury/)
-#### 🌐 [Portfolio](https://sanilaportfolio.vercel.app/)
+#### 🌐 [Portfolio](https://sanilachowdhury.vercel.app/)
