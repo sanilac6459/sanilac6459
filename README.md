@@ -10,11 +10,18 @@
   <a href="mailto:sanilachowdhury@gmail.com"><img src="https://img.shields.io/badge/email-840024?style=for-the-badge&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAADIAAAAkCAYAAADLsGk3AAAGD0lEQVR4XtVZXYhVZRRdu3GytNQMscy0QDJNCrEeorJ%2FiSQwKAwLoWQyCwqygkxmJsHqwR4Mkn7woaLA8KEfYxKiIgorKukfxxQK%2B7VCskzNmRXrsPdlz%2FGe8c5kzHXDwLnnO%2Bf79vr2%2FtZe%2B4wBAMmjzKyX5NEALgcwDUCrxprQegBsBfCGmf1FssXMegoQDuYSkp%2FwyLGvSF7jvreYX5wP4B0AwzwCOwH0pmhQgWuC6MhfZc3Y5MvVZtZlJOX8JgDnAvgOwB3%2BWyHMzjcDEGWPUn4mgMcATAWwHcDZSq0LSfZ4Rt0fZ6YJdr%2BukYwsujedgmsVjbOAAukBAPeQ3GFmz3mklF7NEAmZAIiUDpC8BcADAP7x4zBDCG93ZBEVWXtsR5DBUJp8SJHoSJEQ08o6FYnY8b0AdrvDD5JUVIY7Lbc0CkQLxqL17FDjZXN6VWa0kFwLoNOf2QZgl1%2F35rOwD8CVftBlN4mrSU4QT3uqVZrvmjid%2BvOzNiztpByxGI%2Fn%2B9sgrelri6W6ACilZBsAzAawp%2FY%2BySUeHhWXsSSPJbk%2BhW87yfPCsYpdrjnk74%2FOz%2BUIkRxN8rhDpW5sHMmpJL9I%2FjzlUR1Jcqffb89AdpOclBZ4OL2ssesdTLGz6bkCBMlZJNeRBfDvSb5PcrmA%2Bfgikm%2F72LckXyM518f6sGQCcSnJn5Mfy9K6J6axg4Cc4miLnSeLxfeliYKedQ50AEMVzCe5t0IUfEDy9X4Ew8q8QToT%2FnthmnMPyQU5XUmO6RdImjTAaFd%2BSo6sJVnoMC1KcjrJ%2FT7%2BA8kVokeSL9Rx%2Fk2SbSTvIrk5jcvpKM6atz2Nac6L6py5hoDETgeYKaWF3yJ5kk%2BudJJpwTNKZ%2BPW5NDjpbERJN%2FzYiwGCsLQRoV9SnJKPp%2BJPBoHUppgFMmX0iLdZCE0le%2Fi86L2kDxGOZ7yXHXqER%2FTrreK1v33FWm%2BOSRfSb%2B7lD5lkhk0kEihdMgeTYuJluNszC1TarmYJieKAkdyor%2Bvjchn8cl0%2FvpQdBWQhjSVc3lxwM1sqQtLyQOxVywkylX9qDFaFNOITtQXNz03Iinu6H%2BWm9niSLWi12jAGgIi80JWNF9mtgbAPKBQyNJoqrwL3NEaEH%2BvR%2Fqo5IsKp94RpWsjpCpki8xspTd4qp65lejXGgYSOyShpnMA4EafWde6r9RqMzONV3aXXq31jIpsQecAVGvk9DySo8xsf45sI9YwkGiHvbFZrwh4WjwNYLMvtobkdVVgHITU6wwALwMYCeBXlxyKjDq%2BDar%2BA9V45coedaRcaYOOJV82psO%2B2iN1Ksmtfl%2B7Pd%2Fv1yKTWOwckj%2F6s3%2BK%2BfzZJ9K8UgVFFxgFMpFN9CMDpt8AId6XiAxblZ0leRrJb3xQbLbQxzMVS8b8kkBcVppjdZr%2FI5LjymAGRb%2BJAo8niyIY9lAs4DQasiKDkbWlnbyA5G8%2BgQSqvtYUkSrNsapUEE%2FOYAYMJGkeqdV30%2BQrsgPJ0QBzeoqMTNVdIP7wOaSb1C7U0s2vs84Sc4Xpa8nEvHF%2B3VBqhZY6geSmNGlHPRB1wEwmi8ovy8Xub5JXlUHk%2FE9nqTOtu4Xk5FIa9gtkQgqdZPKHabJCQkcqVFFiiuQkkl%2Bn96UAQrbX7WtSZELjLUvvb0u6SxlTCUShD9TjSX6cJrmvahfrWQKjtkCaSSwU7FQJIluKzNLkh3Tdme7LuCoZr9xVKumBz9PLdw8EREqTg2rUQD9kJDCS%2FWFq2qY5QQR59GmsdHNmSa7fORgQpZwPgdhw8a2IzG0JjFqGi115ywog8TlI7WxuoJb8FxCH01Ijp441TMVUPss6lK8hzKRE46PAYjNTk98quXE4nRqMheQxMzVd8ucZlzfxAbFXQLb45LopFXqzmb3ozY90UcPftP5nE43rO9uzJH8H8HxqA7oVtuEkv%2FQQ7RJFNpHzVaw426WOwOnwj4kqOQfAxvTWZwB2eK8x1CYfo26JMMYDmJWcusHM1mU9pV5ARedIMUUihGntHz3Fv69UR7wnmO69RmUFHyJTK62z3A3gVTPTx7vi34b%2FAnN31bhKAjMFAAAAAElFTkSuQmCC" alt="Email" /></a>
 </p>
 
-My name is Sanila Chowdhury, a Computer Science student at Hunter College and an aspiring **software engineer**, dedicated to creating scalable and impactful solutions.
-
 My journey began in high school with a four-year software engineering course, where I discovered my passion for programming and technology through coding challenges and personal projects. This experience has driven me to pursue a career in tech, turning my creativity and ideas into real-world applications that make a meaningful impact. I strive to keep exploring, grow both personally and professionally, and contribute to the innovations and milestones that are advancing this field.
 
-💼 **Open to new grad software engineering and data analyst roles.**
+
+
+### 🌹 now boarding
+
+- 🎮 **Software Engineer Intern** at **Trance4mation Games**
+- 🚇 **Data Analyst Intern** at the **MTA**
+- 🎓 **CS** at **Hunter College**, Daedalus Honors Scholar, Class of 2027
+- 💼 open to new grad **SWE** and **data analyst** roles
+
+
 
 ### 🛠️ Tech Stack
 
