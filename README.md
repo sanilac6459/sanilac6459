@@ -12,14 +12,12 @@
 
 My journey began in high school with a four-year software engineering course, where I discovered my passion for programming and technology through coding challenges and personal projects. This experience has driven me to pursue a career in tech, turning my creativity and ideas into real-world applications that make a meaningful impact. I strive to keep exploring, grow both personally and professionally, and contribute to the innovations and milestones that are advancing this field.
 
-
-### 🌹 now boarding
+### <img src="rose.png" height="26" align="absmiddle" alt="" /> now boarding
 
 - 🎮 **Software Engineer Intern** at **Trance4mation Games**
 - 🚇 **Data Analyst Intern** at the **MTA**
 - 🎓 **CS** at **Hunter College**, Daedalus Honors Scholar, Class of 2027
 - 💼 open to new grad **SWE** and **data analyst** roles
-
 
 ### 🛠️ Tech Stack
 
