@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://sanilachowdhury.vercel.app">
-    <img src="banner.svg" alt="Hi, I'm Sanila! I'm a full-stack developer, data analyst, software engineer and woman in tech." width="100%" />
+    <img src="banner-garden.svg" alt="Hi, I'm Sanila! I'm a full-stack developer, data analyst, software engineer and woman in tech." width="100%" />
   </a>
 </p>
 
