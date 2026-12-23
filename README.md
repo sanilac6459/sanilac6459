@@ -15,8 +15,8 @@ My journey began in high school with a four-year software engineering course, wh
 ### <img src="rose.png" height="26" align="absmiddle" alt="" /> now boarding
 
 - 🎮 **Software Engineer Intern** at **Trance4mation Games**
-- 🚇 **Data Analyst Intern** at the **MTA**
-- 🎓 **CS** at **Hunter College**, Daedalus Honors Scholar, Class of 2027
+- 🚇 **Data Analyst Intern** at **MTA**
+- 🎓 **CS** at **Hunter College**, Daedalus Honors Scholar '27
 - 💼 open to new grad **SWE** and **data analyst** roles
 
 ### 🛠️ Tech Stack
